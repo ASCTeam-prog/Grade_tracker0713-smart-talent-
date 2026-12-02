@@ -5,14 +5,14 @@
 **Next-Gen Gamified Educational Ecosystem & AI Lab Verification for BSPC**  
 *Геймифицированная цифровая экосистема и ИИ-верификация работ для БГПК*
 
-[![Python](https://shields.io)](https://python.org)
-[![Flet](https://shields.io)](https://flet.dev)
-[![Gemini AI](https://shields.io)](https://google.dev)
-[![SQLite](https://shields.io)](https://sqlite.org)
+[![Python](https://badgen.net)](https://python.org)
+[![Flet](https://badgen.net)](https://flet.dev)
+[![Gemini AI](https://badgen.net)](https://google.dev)
+[![SQLite](https://badgen.net)](https://sqlite.org)
 
-[![License: MIT](https://shields.io)](LICENSE)
-[![License: Apache 2.0](https://shields.io)](LICENSE)
-[![License: BSD 3-Clause](https://shields.io)](LICENSE)
+[![License: MIT](https://badgen.net)](LICENSE)
+[![License: Apache 2.0](https://badgen.net)](LICENSE)
+[![License: BSD 3-Clause](https://badgen.net)](LICENSE)
 
 [**🇬🇧 Read in English**](#-english-version) • [**🇷🇺 Читать на русском**](#-русская-версия) • [**⚖️ Licensing**](#-tri-license-mit--apache-20--bsd-3-clause)
 
