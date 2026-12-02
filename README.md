@@ -1,31 +1,51 @@
-#### English Version
+<div align="center">
 
-#### 🚀 Overview
+# ⚡ SmartTalentBSPC
 
-**SmartTalentBSPC** is a cross-platform mobile and desktop application built with **Python** and **Flet** for the **Brest State Polytechnic College (BSPC)**. It transforms routine academic submissions into an engaging, gamified experience powered by **Google Gemini Vision AI**. 
+**Next-Gen Gamified Educational Ecosystem & AI Lab Verification for BSPC**  
+*Геймифицированная цифровая экосистема и ИИ-верификация работ для БГПК*
 
-Students upload photos of their engineering drawings, lab reports, or videos for instant AI pre-verification, earn **Polytech Coins**, and exchange them in a built-in reward marketplace with cryptographically styled **digital receipts**. 
+[![Python](https://shields.io)](https://python.org)
+[![Flet](https://shields.io)](https://flet.dev)
+[![Gemini AI](https://shields.io)](https://google.dev)
+[![SQLite](https://shields.io)](https://sqlite.org)
 
-#### ✨ Key Features
+[![License: MIT](https://shields.io)](LICENSE)
+[![License: Apache 2.0](https://shields.io)](LICENSE-APACHE)
+[![License: BSD 3-Clause](https://shields.io)](LICENSE-BSD)
+
+[**🌐 English Version**](#english-version) • [**📖 Русская версия**](#русская-версия) • [**📸 Screenshots**](#screenshots--скриншоты) • [**⚖️ Licensing**](#tri-license)
+
+</div>
+
+---
+
+## English Version
+
+### 🚀 Overview
+
+**SmartTalentBSPC** is a cross-platform mobile and desktop application built with **Python** and **Flet** for the **Brest State Polytechnic College (BSPC)**. It transforms routine academic submissions into an engaging, gamified experience powered by **Google Gemini Vision AI**.
+
+Students upload photos of their engineering drawings, lab reports, or videos for instant AI pre-verification, earn **Polytech Coins**, and exchange them in a built-in reward marketplace with cryptographically styled **digital receipts**.
+
+### ✨ Key Features
 
 * **🤖 AI Anti-Cheat & Stamp Verification:** Upload photos of engineering drawings or lab works. **Gemini 2.5 Flash** analyzes image quality, readability, topic relevance, and teacher stamp presence in seconds.
-* **💰 Polytech Coin Wallet:** Receive a +50 welcome bonus upon registration and earn +35 coins for every approved assignment.
-* **🛒 4-Tier Reward Marketplace:** 
-
+* **💰 Polytech Coin Wallet:** Receive a `+50` welcome bonus upon registration and earn `+35` coins for every approved assignment.
+* **🛒 4-Tier Reward Marketplace:**
   * *Insurance:* GOST millimeter paper, drawing sheets, emergency exam kits.
   * *Academic:* Priority internship placement, increased scholarship petitions.
   * *Market:* Free buffet coffee vouchers, branded BSPC hoodies.
   * *Force Majeure:* Amnesty for minor attendance delays.
 * **🧾 Digital Validation Receipts:** Instant generation of official electronic receipts with unique validation codes and SVG barcodes.
-* **🛡️ Curator Panel & BLOB Viewer:** Review submissions alongside AI verdicts, inspect high-res images (with pinch-to-zoom), PDFs, and videos directly from SQLite BLOB storage, and approve rewards in one click.
-* **🌐 VPN-Resilient Networking:** Custom HTTPSConnection enforcing IPv4 + TCP_NODELAY with automatic fallback between **Vertex AI Express**, **Google AI Studio**, and offline mode.
+* **🛡️ Curator Panel & BLOB Viewer:** Review submissions alongside AI verdicts, inspect high-res images (with pinch-to-zoom), PDFs, and videos directly from SQLite `BLOB` storage, and approve rewards in one click.
+* **🌐 VPN-Resilient Networking:** Custom `HTTPSConnection` enforcing IPv4 + `TCP_NODELAY` with automatic fallback between **Vertex AI Express**, **Google AI Studio**, and offline mode.
 
-#### 🛠️ Quick Start
+### 🛠️ Quick Start
 
-bash
-
+```bash
 # 1. Clone the repository
-git clone https://github.com/ASCTeam-prog/Grade_tracker0713-smart-talent-.git
+git clone https://github.com
 cd Grade_tracker0713-smart-talent-
 
 # 2. Install dependencies
@@ -36,50 +56,43 @@ export GEMINI_API_KEY="your_api_key_here"
 
 # 4. Run the app
 python main.py
+```
 
-Используйте код с осторожностью.
+#### 📦 Build for Android / Windows
 
-Скопировать код в буфер обмена.
-
-##### 📦 Build for Android / Windows
-
-bash
-
+```bash
 flet build apk       # Build Android APK
 flet build windows   # Build Windows EXE
+```
 
-Используйте код с осторожностью.
+---
 
-Скопировать код в буфер обмена.
+## Русская версия
 
-#### Русская версия
+### 🚀 О проекте
 
-#### 🚀 О проекте
+**SmartTalentBSPC** — кроссплатформенное мобильное и десктопное приложение на базе **Python** и **Flet**, разработанное для **Брестского государственного политехнического колледжа (БГПК)**. Проект превращает сдачу чертежей и лабораторных работ в современную геймифицированную систему с поддержкой компьютерного зрения **Google Gemini Vision AI**.
 
-**SmartTalentBSPC** — кроссплатформенное мобильное и десктопное приложение на базе **Python** и **Flet**, разработанное для **Брестского государственного политехнического колледжа (БГПК)**. Проект превращает сдачу чертежей и лабораторных работ в современную геймифицированную систему с поддержкой компьютерного зрения **Google Gemini Vision AI**. 
+Студенты загружают фото своих работ на проверку нейросети, накапливают **Политех-коины** и обменивают их на реальные бонусы во встроенном магазине с генерацией **официальных электронных чеков**.
 
-Студенты загружают фото своих работ на проверку нейросети, накапливают **Политех-коины** и обменивают их на реальные бонусы во встроенном магазине с генерацией **официальных электронных чеков**. 
-
-#### ✨ Ключевые возможности
+### ✨ Ключевые возможности
 
 * **🤖 ИИ-верификация Anti-Cheat:** Загружайте фото чертежей со штампом или видеоотчеты. Нейросеть **Gemini 2.5 Flash** оценивает читаемость материала, аккуратность оформления и соответствие теме задания.
-* **💰 Кошелек Политех-коинов:** Стартовый бонус +50 коинов при регистрации и +35 коинов за каждую утвержденную работу.
-* **🛒 Магазин наград (4 категории):** 
-
+* **💰 Кошелек Политех-коинов:** Стартовый бонус `+50` коинов при регистрации и `+35` коинов за каждую утвержденную работу.
+* **🛒 Магазин наград (4 категории):**
   * *Страховка:* лист миллиметровки, чертежная форматка ГОСТ, экстренный набор для ОКР.
   * *Академия:* приоритет в распределении на практику, ходатайство на повышенную стипендию.
   * *Маркет:* бесплатный кофе в буфете БГПК, фирменный свитшот колледжа.
   * *Форс-мажор:* закрытие 1 мелкого пропуска / опоздания.
 * **🧾 Электронные чеки валидации:** После покупки формируется официальный чек с уникальным кодом и SVG штрих-кодом для предъявления в буфете или администрации колледжа.
-* **🛡️ Панель куратора и BLOB-просмотрщик:** Просмотр оригиналов фото (с масштабированием), текстовых файлов, PDF и видео прямо из архива SQLite BLOB и утверждение наград в один клик.
-* **🌐 Устойчивая работа через VPN (IPv4):** Кастомный HTTPS-обработчик с принудительным IPv4, TCP_NODELAY и переключением между **Vertex AI Express**, **Google AI Studio** и автономным режимом.
+* **🛡️ Панель куратора и BLOB-просмотрщик:** Просмотр оригиналов фото (с масштабированием), текстовых файлов, PDF и видео прямо из архива SQLite `BLOB` и утверждение наград в один клик.
+* **🌐 Устойчивая работа через VPN (IPv4):** Кастомный HTTPS-обработчик с принудительным IPv4, `TCP_NODELAY` и переключением между **Vertex AI Express**, **Google AI Studio** и автономным режимом.
 
-#### 🛠️ Быстрый старт
+### 🛠️ Быстрый старт
 
-bash
-
+```bash
 # 1. Клонируйте репозиторий
-git clone https://github.com/ASCTeam-prog/Grade_tracker0713-smart-talent-.git
+git clone https://github.com
 cd Grade_tracker0713-smart-talent-
 
 # 2. Установите зависимости
@@ -90,44 +103,43 @@ export GEMINI_API_KEY="ваш_api_ключ"
 
 # 4. Запустите приложение
 python main.py
+```
 
-Используйте код с осторожностью.
+#### 📦 Сборка под Android / Windows
 
-Скопировать код в буфер обмена.
-
-##### 📦 Сборка под Android / Windows
-
-bash
-
+```bash
 flet build apk       # Сборка APK для Android
 flet build windows   # Сборка EXE для Windows
+```
 
-Используйте код с осторожностью.
+---
 
-Скопировать код в буфер обмена.
+## 📸 Screenshots / Скриншоты
 
-#### 📸 Screenshots / Скриншоты
+| Student Wallet / Кошелек | Gemini AI Check / ИИ-Проверка | Digital Receipt / Чек | Curator Panel / Куратор |
+| :---: | :---: | :---: | :---: |
+| ![Student Wallet](assets/1.png) | ![Gemini AI Verification](assets/2.png) | ![Digital Receipt](assets/3.png) | ![Curator Panel](assets/4.png) |
 
-#### 🏗️ Architecture & Tech Stack / Архитектура и стек
+---
 
-Component / КомпонентTechnology / ТехнологияDescription / Назначение
-****UI Framework****
-Python 3.10+ & FletCross-platform Material Dark UI with inline SVG vector assets
-****AI Vision Engine****
-Google Gemini 2.5 FlashMultimodal inspection of drawings, stamps, and PDF documents
-****Storage Engine****
-SQLite3 (WAL + BLOB)Atomic transactions, binary file archive, zero external DB setup
-****Media Pipeline****
-Pillow (PIL)EXIF auto-rotation & smart compression prior to API transmission
-****Network Layer****
-Custom IPv4 HTTPSTCP_NODELAY + dual-endpoint failover (Vertex AI & AI Studio)
+## 🏗️ Architecture & Tech Stack / Архитектура и стек
 
-#### Tri-License
+| Component / Компонент | Technology / Технология | Description / Назначение |
+| :--- | :--- | :--- |
+| **UI Framework** | `Python 3.10+` & `Flet` | Cross-platform Material Dark UI with inline SVG vector assets |
+| **AI Vision Engine** | `Google Gemini 2.5 Flash` | Multimodal inspection of drawings, stamps, and PDF documents |
+| **Storage Engine** | `SQLite3 (WAL + BLOB)` | Atomic transactions, binary file archive, zero external DB setup |
+| **Media Pipeline** | `Pillow (PIL)` | EXIF auto-rotation & smart compression prior to API transmission |
+| **Network Layer** | `Custom IPv4 HTTPS` | `TCP_NODELAY` + dual-endpoint failover (Vertex AI & AI Studio) |
 
-This project is tri-licensed under your choice of: 
+---
 
-* 🟡 [**MIT License**](/url?sa=i&source=web&rct=j&url=LICENSE&ved=2ahUKEwjghdzPsbWYAxWsZ_EDHUoRCnIQy_kOegcIAggUEJQB&opi=89978449&cd&psig=AOvVaw3boKpL2c9Tk5DN9YJqa-u5&ust=1796323763244000)
-* 🔵 [**Apache License, Version 2.0**](/url?sa=i&source=web&rct=j&url=LICENSE-APACHE&ved=2ahUKEwjghdzPsbWYAxWsZ_EDHUoRCnIQy_kOegcIAggUEJgB&opi=89978449&cd&psig=AOvVaw3boKpL2c9Tk5DN9YJqa-u5&ust=1796323763244000)
-* 🟢 [**BSD 3-Clause "New" or "Revised" License**](/url?sa=i&source=web&rct=j&url=LICENSE-BSD&ved=2ahUKEwjghdzPsbWYAxWsZ_EDHUoRCnIQy_kOegcIAggUEJwB&opi=89978449&cd&psig=AOvVaw3boKpL2c9Tk5DN9YJqa-u5&ust=1796323763244000)
+## Tri-License
+
+This project is tri-licensed under your choice of:
+
+* 🟡 [**MIT License**](LICENSE)
+* 🔵 [**Apache License, Version 2.0**](LICENSE-APACHE)
+* 🟢 [**BSD 3-Clause "New" or "Revised" License**](LICENSE-BSD)
 
 You may use, modify, and distribute this software under the terms of whichever license best fits your needs.
