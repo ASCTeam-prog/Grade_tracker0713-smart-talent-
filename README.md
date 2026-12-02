@@ -11,8 +11,8 @@
 [![SQLite](https://badgen.net)](https://sqlite.org)
 
 [![License: MIT](https://badgen.net)](LICENSE)
-[![License: Apache 2.0](https://badgen.net)](LICENSE)
-[![License: BSD 3-Clause](https://badgen.net)](LICENSE)
+[![License: Apache 2.0](https://badgen.net)](LICENSE-APACHE)
+[![License: BSD 3-Clause](https://badgen.net)](LICENSE-BSD)
 
 [**🇬🇧 Read in English**](#-english-version) • [**🇷🇺 Читать на русском**](#-русская-версия) • [**⚖️ Licensing**](#-tri-license-mit--apache-20--bsd-3-clause)
 
