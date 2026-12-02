@@ -5,18 +5,23 @@
 **Next-Gen Gamified Educational Ecosystem & AI Lab Verification for BSPC**  
 *Геймифицированная цифровая экосистема и ИИ-верификация работ для БГПК*
 
-[![Python](https://shields.io)](https://python.org)
-[![Flet](https://shields.io)](https://flet.dev)
-[![Gemini AI](https://shields.io)](https://google.dev)
-[![SQLite](https://shields.io)](https://sqlite.org)
+<p>
+  <a href="https://python.org"><kbd>🐍 Python 3.10+</kbd></a> •
+  <a href="https://flet.dev"><kbd>🦋 Flet UI</kbd></a> •
+  <a href="https://google.dev"><kbd>✨ Gemini 2.5 Vision</kbd></a> •
+  <a href="https://sqlite.org"><kbd>🗄️ SQLite WAL + BLOB</kbd></a>
+</p>
 
-[![License: MIT](https://shields.io)](LICENSE)
-[![License: Apache 2.0](https://shields.io)](LICENSE-APACHE)
-[![License: BSD 3-Clause](https://shields.io)](LICENSE-BSD)
+<p>
+  <a href="LICENSE"><kbd>🟡 MIT License</kbd></a> •
+  <a href="LICENSE-APACHE"><kbd>🔵 Apache 2.0</kbd></a> •
+  <a href="LICENSE-BSD"><kbd>🟢 BSD 3-Clause</kbd></a>
+</p>
 
 [**🌐 English Version**](#english-version) • [**📖 Русская версия**](#русская-версия) • [**📸 Screenshots**](#screenshots--скриншоты) • [**⚖️ Licensing**](#tri-license)
 
 </div>
+
 
 ---
 
